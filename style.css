@@ -1,0 +1,9 @@
+body{font-family:Tahoma,Arial,sans-serif;margin:0;background:#f7f9fb;color:#1c2a33;line-height:1.9}
+header{background:#0f6b5c;color:#fff;padding:28px 20px;text-align:center}
+header h1{margin:0;font-size:28px}header p{margin:6px 0 0;opacity:.9}
+nav a{color:#fff;margin:0 10px;text-decoration:none}
+main{max-width:760px;margin:24px auto;padding:0 18px}
+.card{background:#fff;border-radius:10px;padding:18px 20px;margin:16px 0;box-shadow:0 1px 4px #0001}
+.card h2{margin:0 0 6px;font-size:20px}a{color:#0f6b5c}
+footer{text-align:center;color:#667;padding:24px;font-size:14px}
+li{margin:4px 0}
